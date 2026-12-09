@@ -1,4 +1,4 @@
-<img width="966" height="653" alt="Screenshot 2026-12-08 125003" src="https://github.com/user-attachments/assets/d5ecbbb8-6552-4eee-afec-869fa8c67310" />
+<img width="1296" height="727" alt="Screenshot 2026-12-09 115252" src="https://github.com/user-attachments/assets/c605d401-ecc3-42ec-9e09-34c38b3048e8" />
 
 ## Dashboard Preview
 
