@@ -1,8 +1,5 @@
-<img width="1296" height="727" alt="Screenshot 2026-12-09 115252" src="https://github.com/user-attachments/assets/c605d401-ecc3-42ec-9e09-34c38b3048e8" />
-
 ## Dashboard Preview
-
-![Purplle Sales Dashboard](images/dashboard.png)
+<img width="1296" height="727" alt="Screenshot 2026-12-09 115252" src="https://github.com/user-attachments/assets/c605d401-ecc3-42ec-9e09-34c38b3048e8" />
 
 ## Dashboard Overview
 
